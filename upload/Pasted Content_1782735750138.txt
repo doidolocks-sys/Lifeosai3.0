@@ -1,0 +1,301 @@
+data	porcentagem	realizadas	não realizadas
+16/09/2025	50.00% ▓▓▓▓▓░░░░░		
+17/09/2025	52.63% ▓▓▓▓▓░░░░░		
+18/09/2025	15.79% ▓▓░░░░░░░░		
+19/09/2025	0.00% ░░░░░░░░░░		
+20/09/2025	21.05% ▓▓░░░░░░░░		
+21/09/2025	0.00% ░░░░░░░░░░		
+22/09/2025	10.00% ▓░░░░░░░░░		
+23/09/2025	0.00% ░░░░░░░░░░		
+24/09/2025	0.00% ░░░░░░░░░░		
+25/09/2025	0.00% ░░░░░░░░░░		
+26/09/2025	42.86% ▓▓▓▓░░░░░░		
+27/09/2025	0.00% ░░░░░░░░░░		
+28/09/2025	0.00% ░░░░░░░░░░		
+29/09/2025	0.00% ░░░░░░░░░░		
+30/09/2025	0.00% ░░░░░░░░░░		
+01/10/2025	42.11% ▓▓▓▓░░░░░░		
+02/10/2025	0.00% ░░░░░░░░░░		
+03/10/2025	0.00% ░░░░░░░░░░		
+04/10/2025	0.00% ░░░░░░░░░░		
+05/10/2025	0.00% ░░░░░░░░░░		
+06/10/2025	0.00% ░░░░░░░░░░		
+07/10/2025	35.29% ▓▓▓▓░░░░░░		
+08/10/2025	0.00% ░░░░░░░░░░		
+09/10/2025	16.67% ▓▓░░░░░░░░		
+10/10/2025	31.25% ▓▓▓░░░░░░░		
+11/10/2025	0.00% ░░░░░░░░░░		
+12/10/2025	0.00% ░░░░░░░░░░		
+13/10/2025	41.18% ▓▓▓▓░░░░░░		
+14/10/2025	36.84% ▓▓▓▓░░░░░░		
+15/10/2025	47.37% ▓▓▓▓▓░░░░░		
+16/10/2025	5.26% ▓░░░░░░░░░		
+17/10/2025	36.84% ▓▓▓▓░░░░░░		
+18/10/2025	0.00% ░░░░░░░░░░		
+19/10/2025	0.00% ░░░░░░░░░░		
+20/10/2025	5.26% ▓░░░░░░░░░		
+21/10/2025	65.00% ▓▓▓▓▓▓▓░░░		
+22/10/2025	0.00% ░░░░░░░░░░		
+23/10/2025	0.00% ░░░░░░░░░░		
+24/10/2025	0.00% ░░░░░░░░░░		
+25/10/2025	0.00% ░░░░░░░░░░		
+26/10/2025	0.00% ░░░░░░░░░░		
+27/10/2025	0.00% ░░░░░░░░░░		
+28/10/2025	0.00% ░░░░░░░░░░		
+29/10/2025	0.00% ░░░░░░░░░░		
+30/10/2025	12.50% ▓░░░░░░░░░		
+31/10/2025	62.50% ▓▓▓▓▓▓░░░░		
+01/11/2025	0.00% ░░░░░░░░░░		
+02/11/2025	0.00% ░░░░░░░░░░		
+03/11/2025	6.25% ▓░░░░░░░░░		
+04/11/2025	26.67% ▓▓▓░░░░░░░		
+05/11/2025	0.00% ░░░░░░░░░░		
+06/11/2025	0.00% ░░░░░░░░░░		
+07/11/2025	25.00% ▓▓▓░░░░░░░		
+08/11/2025	0.00% ░░░░░░░░░░		
+09/11/2025	0.00% ░░░░░░░░░░		
+10/11/2025	0.00% ░░░░░░░░░░		
+11/11/2025	29.41% ▓▓▓░░░░░░░		
+12/11/2025	17.65% ▓▓░░░░░░░░		
+13/11/2025	11.11% ▓░░░░░░░░░		
+14/11/2025	5.56% ▓░░░░░░░░░		
+15/11/2025	0.00% ░░░░░░░░░░		
+16/11/2025	0.00% ░░░░░░░░░░		
+17/11/2025	0.00% ░░░░░░░░░░		
+18/11/2025	27.78% ▓▓▓░░░░░░░		
+19/11/2025	11.11% ▓░░░░░░░░░		
+20/11/2025	11.11% ▓░░░░░░░░░		
+21/11/2025	0.00% ░░░░░░░░░░		
+22/11/2025	0.00% ░░░░░░░░░░		
+23/11/2025	0.00% ░░░░░░░░░░		
+24/11/2025	0.00% ░░░░░░░░░░		
+25/11/2025	5.88% ▓░░░░░░░░░		
+26/11/2025	0.00% ░░░░░░░░░░		
+27/11/2025	0.00% ░░░░░░░░░░		
+28/11/2025	29.41% ▓▓▓░░░░░░░		
+29/11/2025	0.00% ░░░░░░░░░░		
+30/11/2025	0.00% ░░░░░░░░░░		
+01/12/2025	5.88% ▓░░░░░░░░░		
+02/12/2025	22.22% ▓▓░░░░░░░░		
+03/12/2025	44.44% ▓▓▓▓░░░░░░		
+04/12/2025	41.18% ▓▓▓▓░░░░░░		
+05/12/2025	0.00% ░░░░░░░░░░		
+06/12/2025	0.00% ░░░░░░░░░░		
+07/12/2025	0.00% ░░░░░░░░░░		
+08/12/2025	0.00% ░░░░░░░░░░		
+09/12/2025	0.00% ░░░░░░░░░░		
+10/12/2025	0.00% ░░░░░░░░░░		
+11/12/2025	0.00% ░░░░░░░░░░		
+12/12/2025	0.00% ░░░░░░░░░░		
+13/12/2025	0.00% ░░░░░░░░░░		
+14/12/2025	0.00% ░░░░░░░░░░		
+15/12/2025	0.00% ░░░░░░░░░░		
+16/12/2025	0.00% ░░░░░░░░░░		
+17/12/2025	0.00% ░░░░░░░░░░		
+18/12/2025	0.00% ░░░░░░░░░░		
+19/12/2025	0.00% ░░░░░░░░░░		
+20/12/2025	0.00% ░░░░░░░░░░		
+21/12/2025	0.00% ░░░░░░░░░░		
+22/12/2025	0.00% ░░░░░░░░░░		
+23/12/2025	17.65% ▓▓░░░░░░░░		
+24/12/2025	0.00% ░░░░░░░░░░		
+25/12/2025	0.00% ░░░░░░░░░░		
+26/12/2025	0.00% ░░░░░░░░░░		
+27/12/2025	0.00% ░░░░░░░░░░		
+28/12/2025	0.00% ░░░░░░░░░░		
+29/12/2025	23.53% ▓▓░░░░░░░░		
+30/12/2025	23.53% ▓▓░░░░░░░░		
+31/12/2025	0.00% ░░░░░░░░░░		
+01/01/2026	0.00% ░░░░░░░░░░		
+02/01/2026	0.00% ░░░░░░░░░░		
+03/01/2026	20.00% ▓▓░░░░░░░░		
+04/01/2026	0.00% ░░░░░░░░░░		
+05/01/2026	46.15% ▓▓▓▓▓░░░░░		
+06/01/2026	0.00% ░░░░░░░░░░		
+07/01/2026	46.15% ▓▓▓▓▓░░░░░		
+08/01/2026	0.00% ░░░░░░░░░░		
+09/01/2026	0.00% ░░░░░░░░░░		
+10/01/2026	0.00% ░░░░░░░░░░		
+11/01/2026	0.00% ░░░░░░░░░░		
+12/01/2026	80.00% ▓▓▓▓▓▓▓▓░░		
+13/01/2026	0.00% ░░░░░░░░░░		
+14/01/2026	77.78% ▓▓▓▓▓▓▓▓░░		
+15/01/2026	90.00% ▓▓▓▓▓▓▓▓▓░		
+16/01/2026	50.00% ▓▓▓▓▓░░░░░		
+17/01/2026	0.00% ░░░░░░░░░░		
+18/01/2026	0.00% ░░░░░░░░░░		
+19/01/2026	0.00% ░░░░░░░░░░		
+20/01/2026	40.00% ▓▓▓▓░░░░░░		
+21/01/2026	44.44% ▓▓▓▓░░░░░░		
+22/01/2026	77.78% ▓▓▓▓▓▓▓▓░░		
+23/01/2026	77.78% ▓▓▓▓▓▓▓▓░░		
+24/01/2026	0.00% ░░░░░░░░░░		
+25/01/2026	0.00% ░░░░░░░░░░		
+26/01/2026	0.00% ░░░░░░░░░░		
+27/01/2026	33.33% ▓▓▓░░░░░░░		
+28/01/2026	40.00% ▓▓▓▓░░░░░░		
+29/01/2026	26.67% ▓▓▓░░░░░░░		
+30/01/2026	26.67% ▓▓▓░░░░░░░		
+02/02/2026	82.35% ▓▓▓▓▓▓▓▓░░		
+03/02/2026	76.47% ▓▓▓▓▓▓▓▓░░	"Urgentes, Conhecimento Pontual, bomdia, café da manhã, wim hof, banho, dentes, Decorando, Organizador de estudo
+motivation
+motivação, importantes, awaysdo, Rep2.0, Trampo"	
+04/02/2026	64.71% ▓▓▓▓▓▓░░░░	"Urgentes, Conhecimento Pontual, bomdia, café da manhã, wim hof, banho, dentes, Decorando, Organizador de estudo
+Estudos
+motivation
+motivação, awaysdo, Trampo"	
+05/02/2026	82.35% ▓▓▓▓▓▓▓▓░░	"Urgentes, Conhecimento Pontual, bomdia, café da manhã, wim hof, banho, dentes, Organizador de estudo
+Estudos
+motivation
+motivação, awaysdo, Treino Físico
+motivation, Trampo, banho, dentes, marmita"	
+06/02/2026	40.00% ▓▓▓▓░░░░░░	Urgentes, Conhecimento Pontual, bomdia, wim hof, banho, dentes	
+07/02/2026	0.00% ░░░░░░░░░░		
+08/02/2026	0.00% ░░░░░░░░░░		
+09/02/2026	76.92% ▓▓▓▓▓▓▓▓░░	"Urgentes
+Conhecimento Pontual
+vitaminas
+bomdia
+wim hof
+Decorando
+""Organizador de estudo
+Estudos
+motivation
+motivação""
+Banco do brasil
+importantes
+""Treino Físico
+motivation"	
+10/02/2026	80.00% ▓▓▓▓▓▓▓▓░░	"Urgentes, Conhecimento Pontual, vitaminas, bomdia, wim hof, Gastos, Decorando, resolvendo as erradas, Organizador de estudo
+Estudos
+motivation
+motivação, Banco do brasil, Treino Físico
+motivation, marmita"	
+11/02/2026	46.67% ▓▓▓▓▓░░░░░	"Urgentes, Conhecimento Pontual, wim hof, Decorando, Organizador de estudo
+Estudos
+motivation
+motivação, Banco do brasil, Treino Físico
+motivation"	
+12/02/2026	62.50% ▓▓▓▓▓▓░░░░	"vitaminas, wim hof, Urgentes, Conhecimento Pontual, bomdia, Decorando, resolvendo as erradas, Organizador de estudo
+Estudos, Banco do brasil, awaysdo"	
+13/02/2026	52.94% ▓▓▓▓▓░░░░░	"wim hof, Urgentes, Conhecimento Pontual, bomdia, Gastos, Decorando, resolvendo as erradas, Organizador de estudo
+RLMatematica, revisão da folha em branco"	
+14/02/2026	0.00% ░░░░░░░░░░		
+15/02/2026	0.00% ░░░░░░░░░░		
+16/02/2026	0.00% ░░░░░░░░░░		
+17/02/2026	0.00% ░░░░░░░░░░		
+18/02/2026	0.00% ░░░░░░░░░░		
+19/02/2026	52.94% ▓▓▓▓▓░░░░░	wim hof, vitaminas, Urgentes, Conhecimento Pontual, bomdia, Gastos, Decorando, resolvendo as erradas	
+20/02/2026	41.18% ▓▓▓▓░░░░░░	wim hof, Conhecimento Pontual, bomdia, Gastos, Decorando, marmita	
+21/02/2026	58.82% ▓▓▓▓▓▓░░░░	wim hof, vitaminas, Urgentes, Conhecimento Pontual, Gastos, Decorando, importantes, awaysdo, Rep2.0, marmita	
+22/02/2026	63.16% ▓▓▓▓▓▓░░░░	wim hof, Urgentes, Conhecimento Pontual, Gastos, Decorando, resolvendo as erradas, Organizador de estudo, importantes, awaysdo, Rep2.0, marmita, alongamento	
+23/02/2026	21.05% ▓▓░░░░░░░░	wim hof, vitaminas, importantes, Rep2.0	
+24/02/2026	0.00% ░░░░░░░░░░		
+25/02/2026	52.63% ▓▓▓▓▓░░░░░	wim hof, vitaminas, Urgentes, Conhecimento Pontual, bomdia, Gastos, Decorando, resolvendo as erradas, Organizador de estudo	
+26/02/2026	61.11% ▓▓▓▓▓▓░░░░	wim hof, vitaminas, Urgentes, Conhecimento Pontual, bomdia, Gastos, Decorando, resolvendo as erradas, Legislação de Transito, Rep2.0, Treino Físico	
+27/02/2026	86.67% ▓▓▓▓▓▓▓▓▓░	wim hof, vitaminas, Urgentes, Conhecimento Pontual, bomdia, Gastos, Decorando, resolvendo as erradas, Legislação de Transito, importantes, awaysdo, Rep2.0	
+28/02/2026	0.00% ░░░░░░░░░░		
+01/03/2026	0.00% ░░░░░░░░░░		
+02/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, vitaminas, Urgentes, Conhecimento Pontual, bomdia, Gastos, Decorando, resolvendo as erradas, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico
+03/03/2026	68.42% ▓▓▓▓▓▓▓░░░	tarefas realizadas: vitaminas, Urgentes, Conhecimento Pontual, bomdia, Gastos, Decorando, resolvendo as erradas, Legislação de Transito, awaysdo	tarefas não realizadas: wim hof, Organizador de estudo, importantes, Rep2.0, Treino Físico
+04/03/2026	26.32% ▓▓▓░░░░░░░	tarefas realizadas: wim hof, Gastos, Decorando	tarefas não realizadas: vitaminas, Conhecimento Pontual, bomdia, resolvendo as erradas, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico
+05/03/2026	53.33% ▓▓▓▓▓░░░░░	tarefas realizadas: wim hof, bomdia, vitaminas, Urgentes, Gastos, Decorando, resolvendo as erradas, Legislação de Transito	tarefas não realizadas: Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+06/03/2026	40.00% ▓▓▓▓░░░░░░	tarefas realizadas: wim hof, bomdia, vitaminas, Decorando, Legislação de Transito, Rep2.0	tarefas não realizadas: Urgentes, Gastos, resolvendo as erradas, Organizador de estudo, importantes, awaysdo, Treino Físico, Conhecimento Pontual
+07/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, bomdia, vitaminas, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+08/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, bomdia, vitaminas, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+09/03/2026	46.67% ▓▓▓▓▓░░░░░	tarefas realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Organizador de estudo	tarefas não realizadas: vitaminas, Legislação de Transito, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+10/03/2026	20.00% ▓▓░░░░░░░░	tarefas realizadas: wim hof, bomdia, vitaminas	tarefas não realizadas: Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+11/03/2026	46.67% ▓▓▓▓▓░░░░░	tarefas realizadas: wim hof, bomdia, vitaminas, Urgentes, Gastos, resolvendo as erradas, Rep2.0	tarefas não realizadas: Decorando, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Treino Físico, Conhecimento Pontual
+12/03/2026	60.00% ▓▓▓▓▓▓░░░░	tarefas realizadas: wim hof, vitaminas, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Organizador de estudo, importantes	tarefas não realizadas: bomdia, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+13/03/2026	40.00% ▓▓▓▓░░░░░░	tarefas realizadas: wim hof, bomdia, vitaminas, Urgentes, Gastos, resolvendo as erradas	tarefas não realizadas: Decorando, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+14/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, bomdia, vitaminas, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+15/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, bomdia, vitaminas, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Organizador de estudo, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual
+16/03/2026	60.00% ▓▓▓▓▓▓░░░░	tarefas realizadas: wim hof, vitaminas, Gastos, Legislação de Transito, importantes, awaysdo, Rep2.0, Treino Físico, Conhecimento Pontual	tarefas não realizadas: bomdia, Urgentes, resolvendo as erradas, Decorando, Organizador de estudo
+17/03/2026	62.50% ▓▓▓▓▓▓░░░░	tarefas realizadas: wim hof, bomdia, vitaminas, Urgentes, resolvendo as erradas, Decorando, Legislação de Transito, Importantes, sometimes, Treino Físico	tarefas não realizadas: Gastos, RLMatematica, Estudos, musicas novas, Conhecimento Pontual
+18/03/2026	75.00% ▓▓▓▓▓▓▓▓░░	tarefas realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Estudos, vitaminas, Importantes, sometimes, Conhecimento Pontual	tarefas não realizadas: RLMatematica, Treino Físico, musicas novas
+19/03/2026	56.25% ▓▓▓▓▓▓░░░░	tarefas realizadas: wim hof, bomdia, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, vitaminas, Treino Físico	tarefas não realizadas: Urgentes, Estudos, Importantes, sometimes, musicas novas, Conhecimento Pontual
+20/03/2026	43.75% ▓▓▓▓░░░░░░	tarefas realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Importantes	tarefas não realizadas: Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, sometimes, musicas novas, Conhecimento Pontual
+21/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+22/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+23/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+24/03/2026	0.00% ░░░░░░░░░░	tarefas realizadas: Nenhuma	tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+25/03/2026	37.50% ▓▓▓▓░░░░░░	tarefas realizadas: wim hof, Decorando, vitaminas, Importantes, sometimes, musicas novas	tarefas não realizadas: bomdia, Urgentes, Gastos, resolvendo as erradas, Legislação de Transito, RLMatematica, Estudos, Treino Físico, Conhecimento Pontual
+26/03/2026	18.75% ▓▓░░░░░░░░	tarefas realizadas: wim hof, bomdia, musicas novas	tarefas não realizadas: Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, Conhecimento Pontual
+27/03/2026	62.50% ▓▓▓▓▓▓░░░░	Tarefas realizadas: bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, vitaminas, Importantes, sometimes, musicas novas	Tarefas não realizadas: wim hof, RLMatematica, Estudos, Treino Físico, Conhecimento Pontual
+28/03/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+29/03/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+30/03/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+31/03/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+01/04/2026	31.25% ▓▓▓░░░░░░░	Tarefas realizadas: wim hof, bomdia, Urgentes, Gastos, Importantes	Tarefas não realizadas: resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, sometimes, musicas novas, Conhecimento Pontual
+02/04/2026	6.25% ▓░░░░░░░░░	Tarefas realizadas: musicas novas	Tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, Conhecimento Pontual
+03/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+04/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+05/04/2026	6.25% ▓░░░░░░░░░	Tarefas realizadas: Gastos	Tarefas não realizadas: wim hof, bomdia, Urgentes, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, vitaminas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+06/04/2026	37.50% ▓▓▓▓░░░░░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, Legislação de Transito	Tarefas não realizadas: resolvendo as erradas, Decorando, RLMatematica, Estudos, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+07/04/2026	37.50% ▓▓▓▓░░░░░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas	Tarefas não realizadas: Decorando, Legislação de Transito, RLMatematica, Estudos, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+08/04/2026	75.00% ▓▓▓▓▓▓▓▓░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Estudos, Treino Físico, Importantes	Tarefas não realizadas: sometimes, musicas novas, Conhecimento Pontual
+09/04/2026	53.33% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Importantes	Tarefas não realizadas: Legislação de Transito, RLMatematica, Treino Físico, sometimes, musicas novas, Conhecimento Pontual
+10/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+11/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+12/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, RLMatematica, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+13/04/2026	50.00% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Gastos, resolvendo as erradas, Legislação de Transito, Conhecimento Pontual	Tarefas não realizadas: Urgentes, Decorando, Treino Físico, Importantes, sometimes, musicas novas
+14/04/2026	57.14% ▓▓▓▓▓▓░░░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Treino Físico	Tarefas não realizadas: Legislação de Transito, Importantes, sometimes, musicas novas, Conhecimento Pontual
+15/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+16/04/2026	50.00% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, vitaminas, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito	Tarefas não realizadas: bomdia, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+17/04/2026	42.86% ▓▓▓▓░░░░░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas	Tarefas não realizadas: Decorando, Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+18/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+19/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+20/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Decorando, Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+21/04/2026	21.43% ▓▓░░░░░░░░	Tarefas realizadas: wim hof, Gastos, Importantes	Tarefas não realizadas: vitaminas, bomdia, Urgentes, resolvendo as erradas, Decorando, Legislação de Transito, Treino Físico, sometimes, musicas novas, Conhecimento Pontual
+22/04/2026	28.57% ▓▓▓░░░░░░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Gastos	Tarefas não realizadas: Urgentes, resolvendo as erradas, Decorando, Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+23/04/2026	64.29% ▓▓▓▓▓▓░░░░	Tarefas realizadas: vitaminas, bomdia, Urgentes, Gastos, Decorando, resolvendo as erradas, Legislação de Transito, sometimes, musicas novas	Tarefas não realizadas: wim hof, Treino Físico, Importantes, Conhecimento Pontual
+24/04/2026	78.57% ▓▓▓▓▓▓▓▓░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Gastos, Decorando, resolvendo as erradas, Legislação de Transito, Importantes, sometimes, musicas novas, Conhecimento Pontual	Tarefas não realizadas: Urgentes, Treino Físico
+25/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, Decorando, resolvendo as erradas, Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+26/04/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, Decorando, resolvendo as erradas, Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+27/04/2026	50.00% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, vitaminas, bomdia, Urgentes, Gastos, Decorando, resolvendo as erradas	Tarefas não realizadas: Legislação de Transito, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+28/04/2026	57.14% ▓▓▓▓▓▓░░░░	Tarefas realizadas: wim hof, vitaminas, Urgentes, Gastos, Decorando, resolvendo as erradas, Resolvendo as erradas, Legislação de Transito	Tarefas não realizadas: bomdia, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+29/04/2026	66.67% ▓▓▓▓▓▓▓░░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Decorando, resolvendo as erradas, Resolvendo as erradas, Legislação de Transito	Tarefas não realizadas: Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+30/04/2026	46.67% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas	Tarefas não realizadas: bomdia, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+01/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+02/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+03/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+04/05/2026	40.00% ▓▓▓▓░░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos	Tarefas não realizadas: Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+05/05/2026	40.00% ▓▓▓▓░░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, Urgentes, Gastos, Resolvendo as erradas	Tarefas não realizadas: bomdia, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+06/05/2026	33.33% ▓▓▓░░░░░░░	Tarefas realizadas: notícias, vitaminas, Urgentes, Gastos, musicas novas	Tarefas não realizadas: wim hof, bomdia, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, Conhecimento Pontual
+07/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+08/05/2026	6.67% ▓░░░░░░░░░	Tarefas realizadas: Resolvendo as erradas	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+09/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+10/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+11/05/2026	80.00% ▓▓▓▓▓▓▓▓░░	Tarefas realizadas: notícias, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Importantes, sometimes, musicas novas, Conhecimento Pontual	Tarefas não realizadas: wim hof, vitaminas, Treino Físico
+12/05/2026	46.67% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas	Tarefas não realizadas: bomdia, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+13/05/2026	46.67% ▓▓▓▓▓░░░░░	Tarefas realizadas: vitaminas, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando	Tarefas não realizadas: wim hof, notícias, bomdia, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+14/05/2026	73.33% ▓▓▓▓▓▓▓░░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, musicas novas	Tarefas não realizadas: Treino Físico, Importantes, sometimes, Conhecimento Pontual
+15/05/2026	33.33% ▓▓▓░░░░░░░	Tarefas realizadas: wim hof, notícias, bomdia, Urgentes, Gastos	Tarefas não realizadas: vitaminas, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+16/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+17/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Resolvendo as erradas, resolvendo as erradas, Legislação de Transito, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+18/05/2026	60.00% ▓▓▓▓▓▓░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Legislação de Transito, Resolvendo as erradas, Decorando	Tarefas não realizadas: resolvendo as erradas, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+19/05/2026	73.33% ▓▓▓▓▓▓▓░░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Legislação de Transito, Resolvendo as erradas, resolvendo as erradas, Decorando, Treino Físico	Tarefas não realizadas: Importantes, sometimes, musicas novas, Conhecimento Pontual
+20/05/2026	26.67% ▓▓▓░░░░░░░	Tarefas realizadas: wim hof, notícias, Urgentes, Gastos	Tarefas não realizadas: vitaminas, bomdia, Estudos, Resolvendo as erradas 2.0, resolvendo as erradas, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+21/05/2026	40.00% ▓▓▓▓░░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos	Tarefas não realizadas: Estudos, Resolvendo as erradas 2.0, resolvendo as erradas, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+22/05/2026	20.00% ▓▓░░░░░░░░	Tarefas realizadas: notícias, Urgentes, Gastos	Tarefas não realizadas: wim hof, vitaminas, bomdia, Estudos, Resolvendo as erradas 2.0, resolvendo as erradas, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+23/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Estudos, Resolvendo as erradas 2.0, resolvendo as erradas, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+24/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Estudos, Resolvendo as erradas 2.0, resolvendo as erradas, Decorando, Treino Físico, Importantes, sometimes, musicas novas, Conhecimento Pontual
+25/05/2026	73.33% ▓▓▓▓▓▓▓░░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, musicas novas, Conhecimento Pontual	Tarefas não realizadas: Estudos, Treino Físico, Importantes, sometimes
+26/05/2026	46.67% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, Urgentes, Gastos, resolvendo as erradas, musicas novas	Tarefas não realizadas: bomdia, Resolvendo as erradas 2.0, Decorando, Estudos, Treino Físico, Importantes, sometimes, Conhecimento Pontual
+27/05/2026	80.00% ▓▓▓▓▓▓▓▓░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Estudos, Treino Físico, Treino Musical	Tarefas não realizadas: Importantes, sometimes, Conhecimento Pontual
+28/05/2026	60.00% ▓▓▓▓▓▓░░░░	Tarefas realizadas: notícias, vitaminas, Urgentes, Gastos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Estudos, Treino Musical	Tarefas não realizadas: wim hof, bomdia, Treino Físico, Importantes, sometimes, Conhecimento Pontual
+29/05/2026	33.33% ▓▓▓░░░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, Urgentes, Gastos	Tarefas não realizadas: bomdia, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Estudos, Treino Físico, Importantes, sometimes, Treino Musical, Conhecimento Pontual
+30/05/2026	6.67% ▓░░░░░░░░░	Tarefas realizadas: wim hof	Tarefas não realizadas: notícias, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Estudos, Treino Físico, Importantes, sometimes, Treino Musical, Conhecimento Pontual
+31/05/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Estudos, Treino Físico, Importantes, sometimes, Treino Musical, Conhecimento Pontual
+01/06/2026	13.33% ▓░░░░░░░░░	Tarefas realizadas: notícias, vitaminas	Tarefas não realizadas: wim hof, bomdia, Urgentes, Gastos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Estudos, Treino Físico, Importantes, sometimes, Treino Musical, Conhecimento Pontual
+18/06/2026	33.33% ▓▓▓░░░░░░░	Tarefas realizadas: notícias, vitaminas, bomdia, Urgentes, Gastos	Tarefas não realizadas: wim hof, Estudos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Treino Físico, Importantes, sometimes, Treino Musical, Conhecimento Pontual
+19/06/2026	33.33% ▓▓▓░░░░░░░	Tarefas realizadas: notícias, vitaminas, bomdia, Urgentes, Gastos	Tarefas não realizadas: wim hof, Estudos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Treino Físico, Importantes, sometimes, Treino Musical, Conhecimento Pontual
+20/06/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Estudos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Treino Físico, Importantes, sometimes, Treino Musical, Conhecimento Pontual
+21/06/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Gastos, Estudos, resolvendo as erradas, Resolvendo as erradas 2.0, Decorando, Treino Físico, Importantes, sometimes, Treino Musical, Conhecimento Pontual
+22/06/2026	45.45% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, Urgentes, Estudos	Tarefas não realizadas: bomdia, Treino Musical, Importantes, sometimes, Gastos, Conhecimento Pontual
+23/06/2026	54.55% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Estudos	Tarefas não realizadas: Treino Musical, Importantes, sometimes, Gastos, Conhecimento Pontual
+24/06/2026	18.18% ▓▓░░░░░░░░	Tarefas realizadas: wim hof, notícias	Tarefas não realizadas: vitaminas, bomdia, Urgentes, Estudos, Treino Musical, Importantes, sometimes, Gastos, Conhecimento Pontual
+25/06/2026	45.45% ▓▓▓▓▓░░░░░	Tarefas realizadas: wim hof, notícias, bomdia, Urgentes, Estudos	Tarefas não realizadas: vitaminas, Treino Musical, Importantes, sometimes, Gastos, Conhecimento Pontual
+26/06/2026	27.27% ▓▓▓░░░░░░░	Tarefas realizadas: wim hof, notícias, vitaminas	Tarefas não realizadas: bomdia, Urgentes, Estudos, Treino Musical, Importantes, sometimes, Gastos, Conhecimento Pontual
+27/06/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Estudos, Treino Musical, Importantes, sometimes, Gastos, Conhecimento Pontual
+28/06/2026	0.00% ░░░░░░░░░░	Tarefas realizadas: Nenhuma	Tarefas não realizadas: wim hof, notícias, vitaminas, bomdia, Urgentes, Estudos, Treino Musical, Importantes, sometimes, Gastos, Conhecimento Pontual
